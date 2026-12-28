@@ -1,0 +1,6 @@
+id,type,purchaseDate,price,paymentMethod,ownerFullName,cardType,isEmployee
+1,PERS_CARD,2026-03-01,3500.0,DAHABIA,Amine Kaci,JUNIOR,false
+2,PERS_CARD,2026-02-15,2500.0,BARIDIMOB,Yasmine Haddad,SOLIDARITY,false
+3,PERS_CARD,2026-06-10,3750.0,CASH,Mohamed Benali,SENIOR,false
+4,PERS_CARD,2026-01-20,3000.0,DAHABIA,Karim Ould,PARTNER,true
+5,TICKET,2026-12-20,50.0,CASH,Sara Mansouri,,,

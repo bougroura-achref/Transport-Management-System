@@ -1,0 +1,5 @@
+id,date,reporterFullName,type,targetType,targetId,description,gravity
+1,2026-12-02,Amine Kaci,TECHNICAL,VEHICLE,BUS1,"Air conditioning not working",LOW
+2,2026-12-05,Sara Mansouri,PAYMENT,STATION,Oued Smar,"Ticket machine refused the card payment",MEDIUM
+3,2026-12-09,Mohamed Benali,SERVICE,VEHICLE,TRAM1,"Tram left 10 minutes late, no announcement",MEDIUM
+4,2026-12-12,Yasmine Haddad,SERVICE,STATION,El Harrach,"Elevator out of service, no wheelchair access",HIGH

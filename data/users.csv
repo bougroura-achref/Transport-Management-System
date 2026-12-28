@@ -1,0 +1,7 @@
+id,firstName,lastName,dateOfBirth,handicap,matricule,function
+U1,Amine,Kaci,2004-03-12,false,,
+U2,Yasmine,Haddad,1990-07-25,true,,
+U3,Mohamed,Benali,1955-01-08,false,,
+U4,Sara,Mansouri,1988-11-02,false,,
+E5,Karim,Ould,1984-05-17,false,EMP01,AGENT
+E6,Nadia,Ferhat,1979-09-30,false,EMP02,DRIVER
